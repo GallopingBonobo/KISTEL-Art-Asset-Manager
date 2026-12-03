@@ -1,0 +1,33 @@
+name: 问题反馈
+description: 报告 Windows 版 KISTEL 的使用问题
+body:
+  - type: markdown
+    attributes:
+      value: "反馈会公开显示。截图和错误文字请先遮盖私人路径、账户、密钥和客户素材。"
+  - type: textarea
+    id: version
+    attributes:
+      label: 软件和系统版本
+      description: 在“帮助 → 关于与反馈…”复制版本与系统信息。旧版本也可以填写压缩包文件名和 Windows 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样能重现问题？
+      description: 请描述从哪个界面开始、做了哪些操作。与素材有关时，写上文件格式即可。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期待看到什么？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际看到了什么？
+      description: 可附错误原文或已遮盖隐私的截图。如果涉及 3D 预览，也可填写显卡型号。
+    validations:
+      required: true
