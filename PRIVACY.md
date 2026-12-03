@@ -1,6 +1,6 @@
 # KISTEL 桌面版隐私说明
 
-发布者为 KISTEL 开发者。
+发布者为 [G. Bonobo](https://github.com/GallopingBonobo)。
 
 ## 本地素材和版本
 

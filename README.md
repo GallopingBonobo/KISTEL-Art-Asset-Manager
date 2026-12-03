@@ -20,4 +20,4 @@ KISTEL 是面向美术创作者的 Windows 桌面素材管理工具。把磁盘�
 
 请在本仓库的 **Issues → New issue** 选择“问题反馈”。在软件中打开“帮助 → 关于与反馈…”，复制版本与系统信息，再写下“做了什么、期待看到什么、实际看到什么”。公开提交前请遮盖路径、邮箱、密钥和客户素材。[隐私说明](PRIVACY.md)
 
-发布者为 KISTEL 开发者。
+KISTEL 由 [G. Bonobo](https://github.com/GallopingBonobo) 开发。
