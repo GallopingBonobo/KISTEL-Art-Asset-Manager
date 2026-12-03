@@ -1,8 +1,19 @@
 # KISTEL
 
-KISTEL 是面向美术创作者的 Windows 桌面素材管理工具。把磁盘上的素材文件夹设为素材库，就能在一个窗口搜索文件、查看图片和 3D 模型，并为重要修改保存历史版本。
+[English](README.en.md)
 
-**下载状态**　Windows x64 版正在测试。当前候选包仅留在开发端，暂无公开下载。[版本记录](CHANGELOG.md)
+KISTEL 是面向美术创作者的 Windows 素材管理和 AI 创作工作区。把已有文件夹设为素材库，就能在一个窗口搜索文件、预览支持的图片、视频和 3D 模型，并为重要修改保存历史版本。
+
+接入兼容的大模型后，可以在 AI 助手里对话、搜索素材，并在确认后应用标签或批量改名。无限画布支持配置图像提供商或 ComfyUI 来生成图片。网页创作工作区可打开外部 AI 视频服务，并把下载结果归档到素材库。
+
+**下载状态**　Windows x64 便携版目前为本地候选包。公开版本会在本仓库的 Releases 页面提供桌面 ZIP 和同名 SHA-256 校验文件。[下载页面](https://github.com/GallopingBonobo/KISTEL-Releases/releases) · [版本记录](CHANGELOG.md)
+
+## Windows 桌面版
+
+1. 拿到以 `-win-x64.zip` 结尾的桌面包后，完整解压到单独的文件夹，运行里面的 `KISTEL.exe`。包内自带 .NET 10 桌面运行时。升级时先关掉旧版，把新包解压到另一个目录。
+2. 如需校验，在 PowerShell 输入 `Get-FileHash -Algorithm SHA256`，接上一个空格和带引号的 ZIP 完整路径，回车后将结果与同名 `.sha256` 的第一串字符对照。
+3. 3D 模型和实时材质预览需要支持 OpenGL 的显卡驱动。若软件提示缺少 Visual C++ 运行库，点击预览中的微软下载入口，安装或修复 x64 版后重新打开预览。[微软运行库下载页](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist)
+4. 网页工具需要 Edge WebView2。Unreal Engine 桥接插件单独适配。中英文首次使用、升级和恢复说明在 ZIP 内的 `使用说明.txt` 和 `UserGuide.en.txt`。
 
 ## 从素材到历史版本
 
