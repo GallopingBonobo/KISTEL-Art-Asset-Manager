@@ -6,7 +6,7 @@ KISTEL 是面向美术创作者的 Windows 素材管理和 AI 创作工作区。
 
 接入兼容的大模型后，可以在 AI 助手里对话、搜索素材，并在确认后应用标签或批量改名。无限画布支持配置图像提供商或 ComfyUI 来生成图片。网页创作工作区可打开外部 AI 视频服务，并把下载结果归档到素材库。
 
-**下载状态**　Windows x64 便携版目前为本地候选包。公开版本会在本仓库的 Releases 页面提供桌面 ZIP 和同名 SHA-256 校验文件。[下载页面](https://github.com/GallopingBonobo/KISTEL-Releases/releases) · [版本记录](CHANGELOG.md)
+**下载**　KISTEL 1.0.0 RC10 公开测试版已在 Gumroad 提供。下载页包含 Windows x64 桌面 ZIP 和可选 Unreal Engine 桥接插件。[在 Gumroad 下载](https://wangyu14.gumroad.com/l/kistel) · [GitHub Releases](https://github.com/GallopingBonobo/KISTEL-Releases/releases) · [版本记录](CHANGELOG.md)
 
 ## Windows 桌面版
 
@@ -29,7 +29,7 @@ KISTEL 是面向美术创作者的 Windows 素材管理和 AI 创作工作区。
 
 ## 使用许可与赞助
 
-个人和工作室可以免费使用 KISTEL，包括在商业项目中使用和销售自己有权销售的作品。出售 KISTEL 原版、修改版，或将其自有代码并入其他软件后销售，须取得书面许可。赞助完全自愿，当前尚未开放收款渠道。[软件许可](LICENSE.txt)
+个人和工作室可以免费使用 KISTEL，包括在商业项目中使用和销售自己有权销售的作品。出售 KISTEL 原版、修改版，或将其自有代码并入其他软件后销售，须取得书面许可。在 Gumroad 输入 $0 可免费下载，也可以自选金额支持后续开发。[在 Gumroad 支持 KISTEL](https://wangyu14.gumroad.com/l/kistel) · [软件许可](LICENSE.txt)
 
 ## 反馈
 

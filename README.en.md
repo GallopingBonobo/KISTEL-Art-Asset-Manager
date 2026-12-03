@@ -19,7 +19,7 @@ Select supported assets in your KISTEL library and send them to Unreal Editor. U
 
 ## Download
 
-The Windows x64 portable build is in testing. Public ZIP downloads and their SHA-256 checksums will be posted under Releases. [GitHub Releases](https://github.com/GallopingBonobo/KISTEL-Releases/releases)
+The KISTEL 1.0.0 RC10 public preview is available on Gumroad. The download includes the Windows x64 desktop ZIP and an optional Unreal Engine bridge. [Download on Gumroad](https://wangyu14.gumroad.com/l/kistel) · [GitHub Releases](https://github.com/GallopingBonobo/KISTEL-Releases/releases)
 
 1. Extract the entire ZIP to a separate folder.
 2. Run `KISTEL.exe`. The .NET 10 Desktop Runtime is included.
@@ -35,6 +35,6 @@ To report a problem, open **Help → About and Feedback…** in KISTEL and copy 
 
 ## Support
 
-Support is optional. A Gumroad link will be listed here once it is available.
+Enter $0 to download KISTEL for free, or choose an amount to support further development. [Support KISTEL on Gumroad](https://wangyu14.gumroad.com/l/kistel)
 
 Developed by [G. Bonobo](https://github.com/GallopingBonobo).
