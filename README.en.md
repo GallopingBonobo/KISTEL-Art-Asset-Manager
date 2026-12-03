@@ -13,6 +13,10 @@ KISTEL is an asset manager and AI workspace for Windows. Browse your existing pr
 
 ![KISTEL asset library](images/library.png)
 
+## Unreal Engine integration
+
+Select supported assets in your KISTEL library and send them to Unreal Editor. Use the KISTEL Asset Bridge to import them into your configured project. The bridge is installed separately and must match your Unreal Editor build. Support for more game engines is planned.
+
 ## Download
 
 The Windows x64 portable build is in testing. Public ZIP downloads and their SHA-256 checksums will be posted under Releases. [GitHub Releases](https://github.com/GallopingBonobo/KISTEL-Releases/releases)

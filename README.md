@@ -23,6 +23,10 @@ KISTEL 是面向美术创作者的 Windows 素材管理和 AI 创作工作区。
 
 ![Windows 候选版的素材库入口](images/library.png)
 
+## 导入 Unreal Engine
+
+在 KISTEL 素材库里选中支持的素材，发送到 Unreal Editor 后通过 KISTEL Asset Bridge 导入已配置的项目。桥接插件需单独安装，并与 Unreal Editor 的构建版本匹配。后续计划支持更多游戏引擎。
+
 ## 使用许可与赞助
 
 个人和工作室可以免费使用 KISTEL，包括在商业项目中使用和销售自己有权销售的作品。出售 KISTEL 原版、修改版，或将其自有代码并入其他软件后销售，须取得书面许可。赞助完全自愿，当前尚未开放收款渠道。[软件许可](LICENSE.txt)
